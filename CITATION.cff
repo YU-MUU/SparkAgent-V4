@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SparkAgent V4.0: Identity Is Not Appearance"
+abstract: >-
+  Recognition from byte-exact comparison, with three separately recorded
+  relations (match, same kind, same individual), multimodal identity evidence,
+  binding by intervention, and knowledge-driven method availability.
+keywords:
+  - byte-exact matching
+  - gaps as affirmative records
+  - AI-assisted implementation
+authors:
+  - family-names: Gu
+    given-names: Wenkun
+    email: 3657523131@qq.com
+    affiliation: Independent Researcher
+repository-code: "https://github.com/YU-MUU/SparkAgent-V4"
+doi: "10.5281/zenodo.24887864"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24887887"
+    description: "Paper: SparkAgent V4.0: Identity Is Not Appearance"
+license: AGPL-3.0-or-later
+type: software
+version: "4.0.0"
+date-released: "2026-12-06"
